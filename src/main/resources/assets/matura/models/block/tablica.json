@@ -1,0 +1,47 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "a": "matura:block/blat",
+  "m": "matura:block/metal",
+  "z": "matura:block/zielen",
+  "s": "matura:block/szafka",
+  "t": "matura:block/materac",
+  "k": "matura:block/kosz",
+  "d": "matura:block/dzwonek",
+  "particle": "matura:block/blat"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    0,
+    14
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "texture": "#z"
+    },
+    "south": {
+     "texture": "#z"
+    },
+    "east": {
+     "texture": "#z"
+    },
+    "west": {
+     "texture": "#z"
+    },
+    "up": {
+     "texture": "#z"
+    },
+    "down": {
+     "texture": "#z"
+    }
+   }
+  }
+ ]
+}

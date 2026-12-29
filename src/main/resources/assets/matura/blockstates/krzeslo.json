@@ -1,0 +1,20 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "matura:block/krzeslo",
+   "y": 0
+  },
+  "facing=east": {
+   "model": "matura:block/krzeslo",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "matura:block/krzeslo",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "matura:block/krzeslo",
+   "y": 270
+  }
+ }
+}

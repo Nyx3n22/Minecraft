@@ -1,0 +1,20 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "matura:block/tablica",
+   "y": 0
+  },
+  "facing=east": {
+   "model": "matura:block/tablica",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "matura:block/tablica",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "matura:block/tablica",
+   "y": 270
+  }
+ }
+}

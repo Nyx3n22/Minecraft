@@ -1,0 +1,24 @@
+{
+ "schemaVersion": 1,
+ "id": "matura",
+ "version": "1.0.0",
+ "name": "Matura",
+ "description": "Fabularny mod o polskim liceum. Cel: zdać maturę.",
+ "license": "MIT",
+ "icon": "assets/matura/icon.png",
+ "environment": "*",
+ "entrypoints": {
+  "main": [
+   "pl.matura.Mod"
+  ],
+  "client": [
+   "pl.matura.client.Klient"
+  ]
+ },
+ "depends": {
+  "fabricloader": ">=0.16.0",
+  "minecraft": "~1.21.1",
+  "java": ">=21",
+  "fabric-api": "*"
+ }
+}

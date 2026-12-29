@@ -1,0 +1,14 @@
+{
+ "itemGroup.matura": "Matura",
+ "entity.matura.nauczyciel": "Nauczyciel",
+ "item.matura.telefon": "Telefon",
+ "item.matura.dziennik": "Dziennik",
+ "block.matura.lawka": "Ławka szkolna",
+ "block.matura.krzeslo": "Krzesło szkolne",
+ "block.matura.biurko": "Biurko nauczyciela",
+ "block.matura.tablica": "Tablica",
+ "block.matura.szafka": "Szafka",
+ "block.matura.materac": "Materac gimnastyczny",
+ "block.matura.kosz": "Kosz do koszykówki",
+ "block.matura.dzwonek": "Dzwonek"
+}
